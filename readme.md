@@ -15,3 +15,5 @@ The result is stored via executed program in file: "results.txt".
 ## The Four Labs with Results
 ### (1) ::: PAUSING; first doing the program
 
+Great
+
